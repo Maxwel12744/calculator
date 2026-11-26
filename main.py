@@ -2,7 +2,7 @@ import mymath as mm
 a=int(input("Enter first number: "))
 b=int(input("Enter second number: "))
 def operator(a, b):
-    print("Select operation:")
+    print("Select operator:")
     print("1. Add");
     print("2. Subtract")
     print("3. Multiply");
@@ -17,9 +17,15 @@ def operator(a, b):
     elif choice == '4':
         return mm.divide(a, b)
     else:
-        raise ValueError("Invalid operation selected.");
-operator(a, b)        
-print("Sum:", mm.add(a, b))
-print("Difference:", mm.subtract(a, b))
-print("Product:", mm.multiply(a, b))
-print("Quotient:", mm.divide(a, b))
+        raise ValueError("Invalid operator selected.");
+operator(a, b)  
+if operator == '1':
+    print("Sum:", mm.add(a, b))
+elif operator == '2':
+    print("Difference:", mm.subtract(a, b))
+elif operator == '3':
+    print("Product:", mm.multiply(a, b))
+elif operator == '4':
+    print("Quotient:", mm.divide(a, b))
+else:
+    print("Invalid operator selected.")
